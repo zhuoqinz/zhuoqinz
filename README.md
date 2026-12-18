@@ -13,10 +13,10 @@ I'm a master's student in Electrical and Computer Engineering at <a href="https:
 ### 🔎 Research interests
 
 <p>
-  <a href="https://zhuoqinz.github.io/#interest-egocentric"><img src="./assets/interest-glasses.svg" width="274" height="26" alt="Egocentric Vision-Language Models" /></a>
-  <a href="https://zhuoqinz.github.io/#interest-world"><img src="./assets/interest-world.svg" width="119" height="26" alt="World Models" /></a><br />
-  <a href="https://zhuoqinz.github.io/#interest-multimodal"><img src="./assets/interest-multimodal.svg" width="274" height="26" alt="Multimodal Learning" /></a>
-  <a href="https://zhuoqinz.github.io/#interest-reliable"><img src="./assets/interest-chip.svg" width="119" height="26" alt="Reliable AI" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-egocentric"><img src="./assets/interest-glasses-row.svg" width="270" height="26" alt="Egocentric Vision-Language Models" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-world"><img src="./assets/interest-world-row.svg" width="129" height="26" alt="World Models" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-multimodal"><img src="./assets/interest-multimodal-row.svg" width="170" height="26" alt="Multimodal Learning" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-reliable"><img src="./assets/interest-chip-row.svg" width="99" height="26" alt="Reliable AI" /></a>
 </p>
 
 ### 🛠️ Projects I work on
