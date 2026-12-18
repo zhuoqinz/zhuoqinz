@@ -5,9 +5,9 @@
 I'm a master's student in Electrical and Computer Engineering at <a href="https://www.cmu.edu/"><img src="./assets/scottie.svg" width="23" height="19" align="absmiddle" alt="" />&nbsp;Carnegie Mellon University</a>.<br /> I want to build AI that <picture><img src="./assets/focus-globe.svg" width="16" height="15" align="absmiddle" alt="" title="Egocentric Vision-Language Models · Multimodal Learning" /></picture>&nbsp;**understands** the world as we experience it and <picture><img src="./assets/focus-comet.svg" width="16" height="15" align="absmiddle" alt="" title="World Models" /></picture>&nbsp;**anticipates** what&nbsp;comes&nbsp;next,<br /> so we can <picture><img src="./assets/focus-compass.svg" width="16" height="15" align="absmiddle" alt="" title="Reliable AI" /></picture>&nbsp;**rely on it** in&nbsp;everyday&nbsp;life.
 
 <p align="center">
-  <a href="https://zhuoqinz.github.io/"><picture><img src="./assets/lili-website.svg" width="33%" height="72" align="absmiddle" alt="Website" /></picture></a><!--
-  --><a href="https://zhuoqinz.github.io/#publications"><picture><img src="./assets/lili-publications.svg" width="33%" height="72" align="absmiddle" alt="Publications" /></picture></a><!--
-  --><a href="https://zhuoqinz.github.io/cv.html"><picture><img src="./assets/lili-cv.svg" width="33%" height="72" align="absmiddle" alt="CV" /></picture></a>
+  <a href="https://zhuoqinz.github.io/"><picture><img src="./assets/lili-website-compact.svg" width="33%" height="72" align="absmiddle" alt="Website" /></picture></a><!--
+  --><a href="https://zhuoqinz.github.io/#publications"><picture><img src="./assets/lili-publications-compact.svg" width="33%" height="72" align="absmiddle" alt="Publications" /></picture></a><!--
+  --><a href="https://zhuoqinz.github.io/cv.html"><picture><img src="./assets/lili-cv-compact.svg" width="33%" height="72" align="absmiddle" alt="CV" /></picture></a>
 </p>
 
 ### 🔎 Research interests
