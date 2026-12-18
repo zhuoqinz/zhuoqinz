@@ -2,9 +2,9 @@
 
 ### Hi, I'm Zhuoqing Zhong 👋
 
-I'm a master's student in Electrical and Computer Engineering at <a href="https://www.cmu.edu/"><img src="./assets/scottie.svg" width="23" height="19" align="middle" alt="" />&nbsp;Carnegie Mellon University</a>.
+I'm a master's student in Electrical and Computer Engineering at <a href="https://www.cmu.edu/"><img src="./assets/scottie.svg" width="23" height="19" align="absmiddle" alt="" />&nbsp;Carnegie Mellon University</a>.
 
-I want to build AI that <picture><img src="./assets/focus-globe.svg" width="16" height="15" align="middle" alt="" title="Egocentric Vision-Language Models · Multimodal Learning" /></picture>&nbsp;**understands the world as we experience it** and <picture><img src="./assets/focus-comet.svg" width="16" height="15" align="middle" alt="" title="World Models" /></picture>&nbsp;**anticipates what comes next**, so we can <picture><img src="./assets/focus-compass.svg" width="16" height="15" align="middle" alt="" title="Reliable AI" /></picture>&nbsp;**rely on it** in everyday life.
+I want to build AI that <picture><img src="./assets/focus-globe.svg" width="16" height="15" align="absmiddle" alt="" title="Egocentric Vision-Language Models · Multimodal Learning" /></picture>&nbsp;**understands the world as we experience it**<br /> and <picture><img src="./assets/focus-comet.svg" width="16" height="15" align="absmiddle" alt="" title="World Models" /></picture>&nbsp;**anticipates what comes next**, so we can <picture><img src="./assets/focus-compass.svg" width="16" height="15" align="absmiddle" alt="" title="Reliable AI" /></picture>&nbsp;**rely on it** in everyday life.
 
 <p align="right">
   <a href="https://zhuoqinz.github.io/"><img src="./assets/quick-website.svg" width="88" height="28" alt="Website" /></a>
