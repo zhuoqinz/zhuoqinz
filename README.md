@@ -1,16 +1,24 @@
 <img align="right" width="155" src="./assets/lili-working.gif" alt="Lili, my little coding companion, typing on a mint-green laptop." />
 
-### Hi, I'm Zhuoqing Zhong 👋
+### Hi, I'm Zhuoqing Zhong 👋
 
 I'm a master's student in Electrical and Computer Engineering at Carnegie Mellon University.
 
 I want to build AI that [**understands the world as we experience it**](https://zhuoqinz.github.io/#interest-egocentric) and [**anticipates what comes next**](https://zhuoqinz.github.io/#interest-world), so we can [**rely on it**](https://zhuoqinz.github.io/#interest-reliable) in everyday life.
 
+<p align="right">
+  <a href="https://zhuoqinz.github.io/"><img src="./assets/quick-website.svg" width="88" height="28" alt="Website" /></a>
+  <a href="https://zhuoqinz.github.io/#publications"><img src="./assets/quick-publications.svg" width="116" height="28" alt="Publications" /></a>
+  <a href="https://zhuoqinz.github.io/cv.html"><img src="./assets/quick-cv.svg" width="45" height="28" alt="CV" /></a>
+</p>
+
+### 🔎 Research interests
+
 <p>
-  <a href="https://zhuoqinz.github.io/"><img src="./assets/nav-website.svg" height="32" alt="Website" /></a>
-  <a href="https://zhuoqinz.github.io/#publications"><img src="./assets/nav-publications.svg" height="32" alt="Publications" /></a>
-  <a href="https://zhuoqinz.github.io/cv.html"><img src="./assets/nav-cv.svg" height="32" alt="CV" /></a>
-  <a href="mailto:zhuoqinz@andrew.cmu.edu"><img src="./assets/nav-email.svg" height="32" alt="Email" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-egocentric"><img src="./assets/interest-glasses.svg" width="274" height="26" alt="Egocentric Vision-Language Models" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-world"><img src="./assets/interest-world.svg" width="119" height="26" alt="World Models" /></a><br />
+  <a href="https://zhuoqinz.github.io/#interest-multimodal"><img src="./assets/interest-multimodal.svg" width="274" height="26" alt="Multimodal Learning" /></a>
+  <a href="https://zhuoqinz.github.io/#interest-reliable"><img src="./assets/interest-chip.svg" width="119" height="26" alt="Reliable AI" /></a>
 </p>
 
 ### 🛠️ Projects I work on
