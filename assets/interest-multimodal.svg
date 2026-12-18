@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="26" viewBox="0 0 274 26" role="img" aria-label="Multimodal Learning">
+  <style>text{fill:#70479a}@media (prefers-color-scheme:dark){text{fill:#d6b9fa}}</style>
+  <g transform="translate(0 3) scale(.8333)"><rect x="1" y="2.5" width="17" height="15" rx="2.4" fill="#64879c"/>
+        <rect x="2.5" y="4" width="14" height="12" rx="1.1" fill="#dfeef3"/>
+        <circle cx="6" cy="7.3" r="1.65" fill="#e3a251"/>
+        <path fill="#60938b" d="m2.5 14.1 4.3-4.2 2.8 2.6 4.5-5.1 2.4 2.8V16h-14Z"/>
+        <path fill="#84719d" stroke="#fcfbf9" stroke-width="1.2" stroke-linejoin="round" d="M11 9h10a2.5 2.5 0 0 1 2.5 2.5v6A2.5 2.5 0 0 1 21 20h-4.5L12 23v-3h-1a2.5 2.5 0 0 1-2.5-2.5v-6A2.5 2.5 0 0 1 11 9Z"/>
+        <path stroke="#fff" stroke-width="1.4" stroke-linecap="round" d="M12.4 13h7.2m-7.2 3h4.6"/></g>
+  <text x="26" y="18" font-family="Arial, Helvetica, sans-serif" font-size="14">Multimodal Learning</text>
+</svg>
