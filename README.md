@@ -23,7 +23,7 @@ A reading list and benchmark guide for models that understand and respond to aud
 
 ### 📓 From my research notebook
 
-<a href="https://arxiv.org/abs/2610.32258"><img src="./assets/work-medcase.svg" width="36" height="24" align="middle" alt="" />&nbsp; <strong>MedCaseAgent</strong></a> · Accepted at **ICLR 2027** · [Demo](https://huggingface.co/spaces/PediaMedAI/MedCaseAgent)<br />
+<a href="https://arxiv.org/abs/2610.32258"><img src="./assets/work-medcase.svg" width="36" height="24" align="middle" alt="" />&nbsp; <strong>MedCaseAgent</strong></a> · Accepted at **ICLR 2027**<br />
 How can an agent draft a rare disease case report and check it against clinical notes and images?
 
 <a href="https://openaccess.thecvf.com/content/CVPR2026W/CV4CHL/html/Shen_Position_Multimodal_LLMs_Should_Learn_from_Children_CVPRW_2026_paper.html"><img src="./assets/work-children.svg" width="36" height="24" align="middle" alt="" />&nbsp; <strong>Position: Multimodal LLMs Should Learn from Children</strong></a> · CVPR 2026 Workshops (CV4CHL)<br />
