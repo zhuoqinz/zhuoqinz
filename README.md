@@ -4,7 +4,7 @@
 
 I'm a master's student in Electrical and Computer Engineering at Carnegie Mellon University.
 
-My research interests include egocentric vision-language models, world models, and multimodal learning, with an emphasis on reliability in real-world settings.
+I want to build AI that [**understands the world as we experience it**](https://zhuoqinz.github.io/#interest-egocentric) and [**anticipates what comes next**](https://zhuoqinz.github.io/#interest-world), so we can [**rely on it**](https://zhuoqinz.github.io/#interest-reliable) in everyday life.
 
 [Website](https://zhuoqinz.github.io/) · [Publications](https://zhuoqinz.github.io/#publications) · [CV](https://zhuoqinz.github.io/cv.html) · [Email](mailto:zhuoqinz@andrew.cmu.edu)
 
