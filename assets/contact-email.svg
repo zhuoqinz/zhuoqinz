@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="34" viewBox="0 0 224 34" role="img" aria-label="zhuoqinz@andrew.cmu.edu">
+  <rect x=".5" y=".5" width="223" height="33" rx="10" fill="#FCEBDD" stroke="#E9C8AD"/>
+  <g fill="none" stroke="#9A5530" stroke-width="1.55" stroke-linejoin="round">
+    <rect x="12" y="11" width="17" height="12.5" rx="2.2"/>
+    <path d="m12.6 12.2 7.9 5.9 7.9-5.9"/>
+  </g>
+  <text x="38" y="21.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#834626">zhuoqinz@andrew.cmu.edu</text>
+</svg>
