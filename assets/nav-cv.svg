@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="32" viewBox="0 0 68 32" role="img" aria-label="CV">
+  <rect x=".5" y=".5" width="67" height="31" rx="10" fill="#F1EAFB" stroke="#D7C5EA"/>
+  <g fill="none" stroke="#75529B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 9a1 1 0 0 1 1-1h6l5 5v10a1 1 0 0 1-1 1H15a1 1 0 0 1-1-1Z"/>
+    <path d="M21 8v5h5m-9 3h6m-6 4h4"/>
+  </g>
+  <text x="35" y="20.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#634387">CV</text>
+</svg>

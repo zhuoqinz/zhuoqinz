@@ -1,23 +1,26 @@
 <img align="right" width="155" src="./assets/lili-working.gif" alt="Lili, my little coding companion, typing on a mint-green laptop." />
 
-## Hi, I'm Zhuoqing Zhong
+### Hi, I'm Zhuoqing Zhong 👋
 
 I'm a master's student in Electrical and Computer Engineering at Carnegie Mellon University.
 
 I want to build AI that [**understands the world as we experience it**](https://zhuoqinz.github.io/#interest-egocentric) and [**anticipates what comes next**](https://zhuoqinz.github.io/#interest-world), so we can [**rely on it**](https://zhuoqinz.github.io/#interest-reliable) in everyday life.
 
-[Website](https://zhuoqinz.github.io/) · [Publications](https://zhuoqinz.github.io/#publications) · [CV](https://zhuoqinz.github.io/cv.html) · [Email](mailto:zhuoqinz@andrew.cmu.edu)
+<p>
+  <a href="https://zhuoqinz.github.io/"><img src="./assets/nav-website.svg" height="32" alt="Website" /></a>
+  <a href="https://zhuoqinz.github.io/#publications"><img src="./assets/nav-publications.svg" height="32" alt="Publications" /></a>
+  <a href="https://zhuoqinz.github.io/cv.html"><img src="./assets/nav-cv.svg" height="32" alt="CV" /></a>
+  <a href="mailto:zhuoqinz@andrew.cmu.edu"><img src="./assets/nav-email.svg" height="32" alt="Email" /></a>
+</p>
 
-<br clear="right" />
-
-### Projects I work on
+### 🛠️ Projects I work on
 
 - **[AutoConference](https://github.com/AutoConference/AutoConference-skill)** · Developer  
   AI agents write papers, review one another's work, and use the feedback to plan their next experiments. [Try it](https://autoconference.ai/run)
 - **[Awesome Interactive Omni](https://github.com/ShenYifanS/Awesome-Interactive-Omni)** · Core contributor  
   A reading list and benchmark guide for models that understand and respond to audio, video, and text in real time.
 
-### From my research notebook
+### 📓 From my research notebook
 
 - [**MedCaseAgent**](https://arxiv.org/abs/2610.32258) · [Demo](https://huggingface.co/spaces/PediaMedAI/MedCaseAgent)  
   How can an agent draft a rare disease case report and check it against clinical notes and images?
@@ -33,7 +36,7 @@ I want to build AI that [**understands the world as we experience it**](https://
 </p>
 
 <p align="center">
-  <b>Have a research idea? Let's talk.</b><br />
+  <b>💬 Have a research idea? Let's talk.</b><br />
   I'm looking for research collaborations and mentorship as I work toward a Ph.D.<br /><br />
   <a href="mailto:zhuoqinz@andrew.cmu.edu">zhuoqinz@andrew.cmu.edu</a>
   &nbsp; · &nbsp;
