@@ -6,10 +6,10 @@ I'm a master's student in Electrical and Computer Engineering at <a href="https:
 
 I want to build AI that <picture><img src="./assets/focus-globe.svg" width="16" height="15" align="absmiddle" alt="" title="Egocentric Vision-Language Models · Multimodal Learning" /></picture>&nbsp;**understands the world as we experience it**<br /> and <picture><img src="./assets/focus-comet.svg" width="16" height="15" align="absmiddle" alt="" title="World Models" /></picture>&nbsp;**anticipates what comes next**, so we can <picture><img src="./assets/focus-compass.svg" width="16" height="15" align="absmiddle" alt="" title="Reliable AI" /></picture>&nbsp;**rely on it** in everyday life.
 
-<p align="right">
-  <a href="https://zhuoqinz.github.io/"><img src="./assets/quick-website.svg" width="88" height="28" alt="Website" /></a>
-  <a href="https://zhuoqinz.github.io/#publications"><img src="./assets/quick-publications.svg" width="116" height="28" alt="Publications" /></a>
-  <a href="https://zhuoqinz.github.io/cv.html"><img src="./assets/quick-cv.svg" width="45" height="28" alt="CV" /></a>
+<p align="center">
+  <a href="https://zhuoqinz.github.io/"><picture><img src="./assets/lili-website.svg" width="33%" height="104" align="absmiddle" alt="Website" /></picture></a><!--
+  --><a href="https://zhuoqinz.github.io/#publications"><picture><img src="./assets/lili-publications.svg" width="33%" height="104" align="absmiddle" alt="Publications" /></picture></a><!--
+  --><a href="https://zhuoqinz.github.io/cv.html"><picture><img src="./assets/lili-cv.svg" width="33%" height="104" align="absmiddle" alt="CV" /></picture></a>
 </p>
 
 ### 🔎 Research interests
