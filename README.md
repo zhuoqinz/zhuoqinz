@@ -32,8 +32,6 @@ What can children teach us about learning from everyday experience without expli
 <a href="https://doi.org/10.1007/s44443-025-00334-6"><img src="./assets/work-reliability.svg" width="36" height="24" align="middle" alt="" />&nbsp; <strong>Improving Negative Rejection Ability in Language Models</strong></a> · JKSUCIS, 2026<br />
 A review of fine-tuning, RAG, and RAFT for more reliable language models.
 
-[More publications ↗](https://zhuoqinz.github.io/#publications) · [Curriculum vitae ↗](https://zhuoqinz.github.io/files/Zhuoqing_Zhong_CV.pdf)
-
 <p align="center">
   <img src="./assets/divider.svg" width="720" alt="" />
 </p>
