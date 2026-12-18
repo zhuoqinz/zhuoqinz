@@ -1,49 +1,32 @@
-<p align="center">
-  <img src="./assets/welcome.svg" width="900" alt="Welcome to Zhuoqing's little corner — a place to learn, build, and stay curious." />
-</p>
+<img align="right" width="155" src="./assets/lili-working.gif" alt="Lili, my little coding companion, typing on a mint-green laptop." />
 
-<p align="center">
-  <a href="https://zhuoqinz.github.io/"><img src="./assets/link-home.svg" height="34" alt="Personal website" /></a>
-  &nbsp;
-  <a href="mailto:zhuoqinz@andrew.cmu.edu"><img src="./assets/link-email.svg" height="34" alt="Say hello by email" /></a>
-</p>
+## Hi, I'm Zhuoqing Zhong
 
-<p align="center">
-  <img src="./assets/lili-working.gif" width="460" alt="Lili, a fluffy little monkey, typing at a mint-green laptop and occasionally blinking." />
-  <br />
-  <sub>Meet Lili, my little coding companion. Little monkey, busy coding.</sub>
-</p>
+I'm a master's student in Electrical and Computer Engineering at Carnegie Mellon University.
 
-<p align="center">
-  <img src="./assets/divider.svg" width="720" alt="" />
-</p>
+My research interests include egocentric vision-language models, world models, and multimodal learning, with an emphasis on reliability in real-world settings.
 
-### A little about me
+[Website](https://zhuoqinz.github.io/) · [Publications](https://zhuoqinz.github.io/#publications) · [CV](https://zhuoqinz.github.io/cv.html) · [Email](mailto:zhuoqinz@andrew.cmu.edu)
 
-Hi, I'm **Zhuoqing Zhong**, a master's student in **Electrical and Computer Engineering at Carnegie Mellon University**. Previously, I earned my B.Sc. in Computer Science from **Kean University**.
+<br clear="right" />
 
-I'm interested in multimodal learning and reliable language models. My research experience includes language model interpretability, rejection behavior, and cognitive screening.
+### Projects I work on
 
-### On my desk
-
-| Learning to see & understand | Learning to act & be reliable |
-| :--- | :--- |
-| Multimodal large language models · Computer vision | Reinforcement learning · Reliable language models |
-
-I'm also curious about **world models** and **language model agents**.
+- **[AutoConference](https://github.com/AutoConference/AutoConference-skill)** · Developer  
+  AI agents write papers, review one another's work, and use the feedback to plan their next experiments. [Try it](https://autoconference.ai/run)
+- **[Awesome Interactive Omni](https://github.com/ShenYifanS/Awesome-Interactive-Omni)** · Core contributor  
+  A reading list and benchmark guide for models that understand and respond to audio, video, and text in real time.
 
 ### From my research notebook
 
-- **[Position: Multimodal LLMs Should Learn from Children](https://openaccess.thecvf.com/content/CVPR2026W/CV4CHL/html/Shen_Position_Multimodal_LLMs_Should_Learn_from_Children_CVPRW_2026_paper.html)**<br />
-  Learning from the way children form tasks, infer supervision, and keep growing. · *CVPR Workshops, 2026*
-- **[Improving Negative Rejection Ability in Language Models](https://doi.org/10.1007/s44443-025-00334-6)**<br />
-  A review of fine-tuning, RAG, and RAFT for more reliable language models. · *JKSUCIS, 2026*
+- [**MedCaseAgent**](https://arxiv.org/abs/2610.32258) · [Demo](https://huggingface.co/spaces/PediaMedAI/MedCaseAgent)  
+  How can an agent draft a rare disease case report and check it against clinical notes and images?
+- [**Position: Multimodal LLMs Should Learn from Children**](https://openaccess.thecvf.com/content/CVPR2026W/CV4CHL/html/Shen_Position_Multimodal_LLMs_Should_Learn_from_Children_CVPRW_2026_paper.html) · CVPR 2026 Workshops (CV4CHL)  
+  What can children teach us about learning from everyday experience without explicit instructions?
+- [**Improving Negative Rejection Ability in Language Models**](https://doi.org/10.1007/s44443-025-00334-6) · JKSUCIS, 2026  
+  A review of fine-tuning, RAG, and RAFT for more reliable language models.
 
-<p>
-  <a href="https://zhuoqinz.github.io/#publications">More publications ↗</a>
-  &nbsp; · &nbsp;
-  <a href="https://zhuoqinz.github.io/files/Zhuoqing_Zhong_CV.pdf">Curriculum vitae ↗</a>
-</p>
+[More publications ↗](https://zhuoqinz.github.io/#publications) · [Curriculum vitae ↗](https://zhuoqinz.github.io/files/Zhuoqing_Zhong_CV.pdf)
 
 <p align="center">
   <img src="./assets/divider.svg" width="720" alt="" />
@@ -55,8 +38,6 @@ I'm also curious about **world models** and **language model agents**.
   <a href="mailto:zhuoqinz@andrew.cmu.edu">zhuoqinz@andrew.cmu.edu</a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/zhuoqing-zhong-909679406">LinkedIn</a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="900" alt="Thanks for stopping by. Lili saved you a seat." />
+  &nbsp; · &nbsp;
+  <a href="https://x.com/zhuoqinz">X</a>
 </p>
