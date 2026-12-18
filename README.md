@@ -4,7 +4,7 @@
 
 I'm a master's student in Electrical and Computer Engineering at <a href="https://www.cmu.edu/"><img src="./assets/scottie.svg" width="23" height="19" align="absmiddle" alt="" />&nbsp;Carnegie Mellon University</a>.
 
-I want to build AI that <picture><img src="./assets/focus-globe.svg" width="16" height="15" align="absmiddle" alt="" title="Egocentric Vision-Language Models · Multimodal Learning" /></picture>&nbsp;**understands the world as we experience it**<br /> and <picture><img src="./assets/focus-comet.svg" width="16" height="15" align="absmiddle" alt="" title="World Models" /></picture>&nbsp;**anticipates what comes next**, so we can <picture><img src="./assets/focus-compass.svg" width="16" height="15" align="absmiddle" alt="" title="Reliable AI" /></picture>&nbsp;**rely on it** in everyday life.
+I want to build AI that<br /> <picture><img src="./assets/focus-globe.svg" width="16" height="15" align="absmiddle" alt="" title="Egocentric Vision-Language Models · Multimodal Learning" /></picture>&nbsp;**understands the world as we experience&nbsp;it**&nbsp;and<br /> <picture><img src="./assets/focus-comet.svg" width="16" height="15" align="absmiddle" alt="" title="World Models" /></picture>&nbsp;**anticipates what comes next**, so&nbsp;we&nbsp;can<br /> <picture><img src="./assets/focus-compass.svg" width="16" height="15" align="absmiddle" alt="" title="Reliable AI" /></picture>&nbsp;**rely on it** in everyday life.
 
 <p align="center">
   <a href="https://zhuoqinz.github.io/"><picture><img src="./assets/lili-website.svg" width="33%" height="104" align="absmiddle" alt="Website" /></picture></a><!--
