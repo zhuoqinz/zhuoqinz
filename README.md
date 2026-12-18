@@ -22,7 +22,7 @@ I want to build AI that [**understands the world as we experience it**](https://
 
 ### 📓 From my research notebook
 
-- [**MedCaseAgent**](https://arxiv.org/abs/2610.32258) · [Demo](https://huggingface.co/spaces/PediaMedAI/MedCaseAgent)  
+- [**MedCaseAgent**](https://arxiv.org/abs/2610.32258) · Accepted at **ICLR 2027** · [Demo](https://huggingface.co/spaces/PediaMedAI/MedCaseAgent)  
   How can an agent draft a rare disease case report and check it against clinical notes and images?
 - [**Position: Multimodal LLMs Should Learn from Children**](https://openaccess.thecvf.com/content/CVPR2026W/CV4CHL/html/Shen_Position_Multimodal_LLMs_Should_Learn_from_Children_CVPRW_2026_paper.html) · CVPR 2026 Workshops (CV4CHL)  
   What can children teach us about learning from everyday experience without explicit instructions?
